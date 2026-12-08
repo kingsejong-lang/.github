@@ -2,7 +2,7 @@
 
 # KingSejong
 
-**한글 문법으로 프로그래밍하는 언어 (v0.9.0)**
+**한글 문법으로 프로그래밍하는 언어 (v0.9.1)**
 
 `배열을 걸러낸다(...)` 처럼 조사로 메서드를 잇는 인터프리터 언어이자, 마크다운 문서의 한국어 절차문을 결정적 코드로 컴파일해 실행하는 워크플로우 엔진입니다. 받침에 따라 `을/를` 처럼 달라지는 조사를 모두 알아듣습니다.
 
@@ -11,7 +11,7 @@
 [플레이그라운드](https://kingsejong-lang.github.io/kingsejong-lang/) ·
 [문서](https://kingsejong-lang.github.io/kingsejong-lang/docs/) ·
 [API 레퍼런스](https://kingsejong-lang.github.io/kingsejong-lang/api/) ·
-[릴리스 (v0.9.0)](https://github.com/kingsejong-lang/kingsejong-lang/releases/tag/v0.9.0) ·
+[릴리스 (v0.9.1)](https://github.com/kingsejong-lang/kingsejong-lang/releases/tag/v0.9.1) ·
 [토론](https://github.com/kingsejong-lang/kingsejong-lang/discussions)
 
 </div>
@@ -65,7 +65,7 @@
 
 | 저장소 | 설명 |
 |---|---|
-| [kingsejong-lang](https://github.com/kingsejong-lang/kingsejong-lang) | 언어 본체 (`v0.9.0`): 렉서·파서·평가기·바이트코드 VM, 한국어 절차문 워크플로우 컴파일러(`kingsejong workflow`), 표준 라이브러리, LSP 서버, 린터·포매터, VS Code 확장, WASM 웹 플레이그라운드 |
+| [kingsejong-lang](https://github.com/kingsejong-lang/kingsejong-lang) | 언어 본체 (`v0.9.1`): 렉서·파서·평가기·바이트코드 VM, 한국어 절차문 워크플로우 컴파일러(`kingsejong workflow`), 표준 라이브러리, LSP 서버, 린터·포매터, VS Code 확장, WASM 웹 플레이그라운드 |
 | [kingsejong-examples](https://github.com/kingsejong-lang/kingsejong-examples) | 기초부터 실습 프로젝트까지 예제로 배우는 KingSejong 레슨 모음 |
 | [playground-frontend](https://github.com/kingsejong-lang/playground-frontend) | 여러 언어를 실행하는 멀티 언어 웹 코드 플레이그라운드 프런트엔드 (Next.js) |
 | [playground-backend](https://github.com/kingsejong-lang/playground-backend) | 샌드박스 컨테이너 기반 코드 실행 백엔드 및 KingSejong 런타임 이미지 |
